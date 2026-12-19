@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { @apply bg-charcoal font-sans text-white antialiased; overflow-x: hidden; }
+:focus-visible { outline: 2px solid #86C232; outline-offset: 3px; }
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+  .eyebrow { @apply mb-3 inline-block font-sans text-xs font-medium uppercase tracking-[0.2em] text-lime; }
+  .h2 { @apply font-display text-3xl font-semibold tracking-tight sm:text-4xl lg:text-[44px] lg:leading-[1.1]; }
+  .lead { @apply text-base leading-7 text-white/70 sm:text-lg; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded px-6 py-3 text-sm font-semibold transition duration-300 active:scale-[.98]; }
+  .btn-primary { @apply bg-olive text-white hover:bg-lime hover:text-charcoal hover:shadow-[0_8px_30px_-8px_rgba(134,194,50,.6)]; }
+  .btn-ghost { @apply border border-white/25 text-white hover:border-lime hover:text-lime; }
+  .card { @apply rounded-lg border border-white/10 bg-charcoal-800/30 transition duration-300; }
+  .field { @apply w-full rounded border border-white/15 bg-charcoal-950 px-4 py-3 text-sm text-white placeholder:text-neutral2 transition focus:border-olive focus:outline-none focus:ring-2 focus:ring-olive/40; }
+}
+
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); transition-delay: var(--d, 0ms); }
+.reveal.in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  .reveal { opacity: 1; transform: none; }
+}
