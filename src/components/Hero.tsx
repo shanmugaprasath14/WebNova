@@ -59,9 +59,10 @@ export default function Hero() {
           />
           <div aria-hidden className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-[#050607]/85 via-[#050607]/40 to-transparent lg:block" />
           <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-[#050607]/80 to-transparent" />
+          <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#050607] to-transparent lg:hidden" />
         </div>
 
-        <div className="container-x relative z-10 flex flex-1 items-center py-6 lg:absolute lg:inset-0 lg:py-0 lg:pt-[72px]">
+        <div className="container-x relative z-10 flex flex-1 items-start pb-10 pt-6 lg:absolute lg:inset-0 lg:items-center lg:py-0 lg:pt-[72px]">
           <div ref={textRef} className="max-w-xl will-change-transform lg:max-w-[560px]">
             <p className="eyebrow">WebNova</p>
             <h1 className="font-display text-[30px] font-bold leading-[1.1] tracking-tight sm:text-5xl lg:text-[56px]">
